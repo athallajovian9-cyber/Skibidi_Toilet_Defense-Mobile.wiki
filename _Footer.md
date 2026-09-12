@@ -1,0 +1,1 @@
+_Skibidi Toilet Defense: Sigma Edition — Mobile wiki. Community-maintained; stats pulled from the mobile game source._
